@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Áquaflora: a vida começa na água. Conheça a origem da vida nos oceanos e como preservar nossos rios e nascentes.">
+    <title>Áquaflora | A vida começa na água</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+     
+        :root {
+            --cor-fundo: #eef2f3;
+            --cor-caixa: #ffffff;
+            --cor-destaque: #0077b6;
+            --cor-titulo: #041616;
+            --cor-titulo-fundo: #f0f7f7;
+            --cor-texto: #333333;
+
+            --fonte-titulo: 'Carter One', cursive, sans-serif;
+            --fonte-texto: 'Lato', Arial, sans-serif;
+
+            --largura-conteudo: 800px;
+            --raio: 12px;
+        }
+        
+        body {
+            margin: 0;
+            font-family: var(--fonte-texto);
+            line-height: 1.6;
+            color: var(--cor-texto);
+            background-color: var(--cor-fundo);
+        }
+             main{
+            background-color: RGB (144, 190, 109);
+            width: 1024px;
+            padding: 10px;
+            margin: auto;
+        }
+   nav ul{
+            height: 38px;
+            list-style: none;
+            padding: 0;
+            border: none; 
+            background-color: transparent;
+        }
+ 
+        nav ul li{
+            float: left;
+            border: none; 
+        }
+ 
+ 
+        nav ul li a{
+            color:#2D6A4F;
+            text-decoration: none;
+            font-size: 1.2em;
+            padding: 8px 18px;
+            line-height: 2em;
+            text-align: center;
+        }
+        
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--fonte-texto);
+            line-height: 1.6;
+            color: var(--cor-texto);
+            background-color: var(--cor-fundo);
+        }
+
+       
+        .parallax {
+            position: relative;
+            display: grid;
+            place-items: center;
+            min-height: 50vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        .parallax--hero {
+            min-height: 100vh;
+            background-image: url('imagens/Logo.jfif');
+        }
+
+        .parallax--rio-1{
+            min-height: 450px;
+            background-image: url('imagens/Duas.png');
+        }
+        .parallax--rio-2 {
+            min-height: 450px;
+            background-image: url('imagens/Imagem\ do\ ChatGPT\ 17\ de\ out.\ de\ 2026\,\ 18_19_57.jpg');
+        }
+
+
+
+        .parallax__titulo {
+            margin: 0 20px;
+            padding: 20px 30px;
+            font-family: var(--fonte-titulo);
+            font-size: clamp(1.4rem, 4vw, 2.2rem);
+            font-weight: 400;
+            letter-spacing: 3px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #ffffff;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 8px;
+        }
+
+   
+        main {
+            padding: 20px 20px 40px;
+        }
+
+        .caixa {
+            max-width: var(--largura-conteudo);
+            margin: 40px auto;
+            padding: 30px 40px;
+            background-color: var(--cor-caixa);
+            border-top: 5px solid var(--cor-destaque);
+            border-radius: var(--raio);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.459);
+        }
+
+        .caixa h2 {
+            margin: 10px 0 15px;
+            padding: 10px 15px;
+            font-family: var(--fonte-titulo);
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--cor-titulo);
+            background-color: var(--cor-titulo-fundo);
+            border-left: 4px solid var(--cor-destaque);
+            border-radius: 4px;
+        }
+
+        .caixa p {
+            margin: 0 0 15px;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        .caixa p:last-child {
+            margin-bottom: 0;
+        }
+
+        .caixa ul {
+            margin: 0 0 20px;
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+
+        .caixa li {
+            margin-bottom: 8px;
+        }
+
+      
+        .caixa p + h2 {
+            margin-top: 30px;
+        }
+
+      
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #ffffff;
+            background-color: var(--cor-titulo);
+        }
+
+      
+        @media (max-width: 1024px), (hover: none) {
+            .parallax {
+                background-attachment: scroll;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .caixa {
+                padding: 20px;
+                margin: 24px auto;
+            }
+
+            .caixa p {
+                text-align: left;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .parallax {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+</head>
+
+<body>
+     <body style="background-color: rgb(245, 245, 245);">
+    <main>
+        <nav>
+            <ul>
+                <li><a href="pag2.html">A vida começa na água</a></li>
+                <li><a href="pag3.html">Nossa missão</a></li>
+                <li><a href="pag4.html">A natureza precisa de nós</a></li>
+                <li><a href="pag5.html">Faça parte dessa corrente</a></li>
+                <li><a href="pag6.html">Doações</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <header class="parallax parallax--hero" role="img" aria-label="Imagem de água e natureza">
+    </header>
+
+    <main>
+<center><h1>Faça Parte Dessa Corrente</h1></center>
+<center><h2>Cada atitude gera uma mudança. Cada pessoa fortalece essa corrente.</h2></center>
+       
+        <section class="caixa">
+            
+        <p>A preservação da água e do meio ambiente é uma responsabilidade compartilhada. Não precisamos realizar grandes feitos sozinhos para transformar a realidade. Quando cada pessoa contribui com pequenas atitudes, criamos uma corrente de conscientização capaz de alcançar comunidades inteiras e inspirar gerações.
+
+Fazer parte dessa corrente significa entender que nossas escolhas têm consequências. Economizar água, evitar o descarte inadequado de resíduos, proteger rios e nascentes e incentivar outras pessoas a cuidar da natureza são ações que ajudam a construir um futuro mais sustentável.
+
+Mas essa transformação vai além das atitudes individuais. Ela cresce quando pessoas, comunidades, empresas e organizações se unem por um propósito comum: garantir que a água continue sendo fonte de vida para todos.
+
+Nossa ONG acredita na força da união e no poder da participação coletiva. Queremos conectar pessoas que compartilham o mesmo compromisso com a preservação dos recursos hídricos, transformando preocupação em iniciativas concretas e esperança em resultados.
+
+Você também pode fazer parte dessa mudança. Compartilhe essa causa, conscientize quem está ao seu redor e participe de ações que contribuam para proteger o nosso patrimônio natural.
+
+A corrente começa com uma pessoa, ganha força com muitas outras e se transforma em um movimento capaz de fazer a diferença.</p>
+<p>Junte-se a nós. Por cada gota, por cada rio e por um futuro em que a água continue sendo um direito e uma fonte de vida para todos.</p>
+            
+        </section>
+
+      
+    <div class="parallax parallax--rio-1" role="img" aria-label="Imagem de um rio">
+        
+    </div>
+
+
+      
+
+ 
+
+
+    <div class="parallax parallax--rio-2" role="img" aria-label="Imagem de um rio">
+    </div>
+    <center><p><a href="pag1.html">Voltar para a página inicial</a></p></center>
+
+    <footer>
+        <p>&copy; 2026 Áquaflora. Preservar é viver.</p>
+    </footer>
+
+</body>
+</html>

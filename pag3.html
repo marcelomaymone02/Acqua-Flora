@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Áquaflora: a vida começa na água. Conheça a origem da vida nos oceanos e como preservar nossos rios e nascentes.">
+    <title>Áquaflora | A vida começa na água</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+     
+        :root {
+            --cor-fundo: #eef2f3;
+            --cor-caixa: #ffffff;
+            --cor-destaque: #0077b6;
+            --cor-titulo: #041616;
+            --cor-titulo-fundo: #f0f7f7;
+            --cor-texto: #333333;
+
+            --fonte-titulo: 'Carter One', cursive, sans-serif;
+            --fonte-texto: 'Lato', Arial, sans-serif;
+
+            --largura-conteudo: 800px;
+            --raio: 12px;
+        }
+
+        
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--fonte-texto);
+            line-height: 1.6;
+            color: var(--cor-texto);
+            background-color: var(--cor-fundo);
+        }
+             main{
+            background-color: RGB (144, 190, 109);
+            width: 1024px;
+            padding: 10px;
+            margin: auto;
+        }
+   nav ul{
+            height: 38px;
+            list-style: none;
+            padding: 0;
+            border: none; 
+            background-color: transparent;
+        }
+ 
+        nav ul li{
+            float: left;
+            border: none; 
+        }
+ 
+ 
+        nav ul li a{
+            color:#2D6A4F;
+            text-decoration: none;
+            font-size: 1.2em;
+            padding: 8px 18px;
+            line-height: 2em;
+            text-align: center;
+        }
+        
+        .parallax {
+            position: relative;
+            display: grid;
+            place-items: center;
+            min-height: 50vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        .parallax--hero {
+            min-height: 100vh;
+            background-image: url('imagens/Logo.jfif');
+        }
+
+        .parallax--rio-1,
+        .parallax--rio-2 {
+            min-height: 450px;
+            background-image: url('imagens/Rioo.png');
+        }
+
+        .parallax__titulo {
+            margin: 0 20px;
+            padding: 20px 30px;
+            font-family: var(--fonte-titulo);
+            font-size: clamp(1.4rem, 4vw, 2.2rem);
+            font-weight: 400;
+            letter-spacing: 3px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #ffffff;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 8px;
+        }
+
+        main {
+            padding: 20px 20px 40px;
+        }
+
+        .caixa {
+            max-width: var(--largura-conteudo);
+            margin: 40px auto;
+            padding: 30px 40px;
+            background-color: var(--cor-caixa);
+            border-top: 5px solid var(--cor-destaque);
+            border-radius: var(--raio);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.459);
+        }
+
+        .caixa h2 {
+            margin: 10px 0 15px;
+            padding: 10px 15px;
+            font-family: var(--fonte-titulo);
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--cor-titulo);
+            background-color: var(--cor-titulo-fundo);
+            border-left: 4px solid var(--cor-destaque);
+            border-radius: 4px;
+        }
+
+        .caixa p {
+            margin: 0 0 15px;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        .caixa p:last-child {
+            margin-bottom: 0;
+        }
+
+        .caixa ul {
+            margin: 0 0 20px;
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+
+        .caixa li {
+            margin-bottom: 8px;
+        }
+
+        .caixa p + h2 {
+            margin-top: 30px;
+        }
+
+        
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #ffffff;
+            background-color: var(--cor-titulo);
+        }
+
+   /
+        @media (max-width: 1024px), (hover: none) {
+            .parallax {
+                background-attachment: scroll;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .caixa {
+                padding: 20px;
+                margin: 24px auto;
+            }
+
+            .caixa p {
+                text-align: left;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .parallax {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+</head>
+
+<body>
+      <body style="background-color: rgb(245, 245, 245);">
+    <main>
+        <nav>
+            <ul>
+                <li><a href="pag2.html">A vida começa na água</a></li>
+                <li><a href="pag3.html">Nossa missão</a></li>
+                <li><a href="pag4.html">A natureza precisa de nós</a></li>
+                <li><a href="pag5.html">Faça parte dessa corrente</a></li>
+                <li><a href="pag6.html">Doações</a></li>
+            </ul>
+        </nav>
+    </main>
+<body>
+
+    <header class="parallax parallax--hero" role="img" aria-label="Imagem de água e natureza">
+    </header>
+
+    <main>
+<center><h1>Nossa missão</h1></center>
+        <section class="caixa">
+            <h2>Nossa Missão: Proteger a Fonte da Vida e Restaurar o Futuro</h2>
+            <p>Se a vida começa na água, a nossa missão começa na responsabilidade de mantê-la viva, limpa e abundante. Na Áquaflora, entendemos que defender os recursos hídricos e a biodiversidade marinha e costeira não é apenas um compromisso ecológico, mas uma urgência para a sobrevivência de todas as espécies.</p>
+            <p>Nascemos da convicção de que é possível transformar a nossa relação com os ecossistemas aquáticos por meio da ação direta, do conhecimento científico e do engajamento comunitário.</p>
+        </section>
+
+        <section class="caixa">
+            <h2>O Que Nos Move</h2>
+            <p>A água conecta tudo: da menor nascente ao oceano mais profundo, da flora que protege as margens dos rios às comunidades que dependem de águas puras para prosperar. No entanto, o avanço da poluição, a degradação ambiental e as mudanças climáticas colocam em risco esses ambientes vitais.</p>
+            <p>Nossa missão é atuar como uma força de regeneração, proteção e conscientização, promovendo soluções sustentáveis para combater os impactos negativos sobre nossas águas e faixas costeiras.</p>
+        </section>
+
+    </main>
+
+    <div class="parallax parallax--rio-1" role="img" aria-label="Imagem de um rio">
+        
+    </div>
+
+    <main>
+
+        <section class="caixa">
+            <h2>Como Transformamos a Missão em Ação</h2>
+            <p>Para cumprir nosso propósito, a Áquaflora estrutura suas ações em pilares fundamentais:</p>
+
+            <ul>
+                <li><strong>Conservação e Regeneração:</strong>Projetos voltados para a preservação de recursos hídricos, proteção da biodiversidade marinha e restauração de vegetações ciliares e ecossistemas costeiros. </li>
+                <li><strong>Educação Ambiental e Conscientização:</strong> Disseminação de conhecimento para formar cidadãos e comunidades engajadas na defesa do meio ambiente e no uso consciente da água.</li>
+                <li><strong>Pesquisa e Inovação:</strong> Utilização de dados, tecnologia e boas práticas científicas para embasar iniciativas de impacto duradouro.</li>
+                <li><strong>Engajamento Comunitário:</strong> Fortalecimento do voluntariado e parcerias com a sociedade civil para que o cuidado com as águas seja uma construção coletiva</li>
+
+            </ul>
+
+        </section>
+
+        <section class="caixa">
+            <h2>O Futuro Que Queremos Construir</h2>
+            <p>Garantir águas limpas e ecossistemas equilibrados é garantir a continuidade da própria vida. Queremos ver rios despoluídos, oceanos repletos de biodiversidade e comunidades plenamente conscientes da importância da preservação hídrica.</p>
+            <p>Cada ação que realizamos hoje é um investimento direto no equilíbrio do planeta de amanhã.</p>
+        </section>
+
+        <section class="caixa">
+            <h2>Seja Parte do Nosso Propósito</h2>
+            <p>A missão de proteger a água pertence a todos nós. Seja voluntário, parceiro ou apoiador da Áquaflora e ajude a defender a origem e o futuro da vida</p>
+        </section>
+
+    </main>
+
+    <div class="parallax parallax--rio-2" role="img" aria-label="Imagem de um rio">
+    </div>
+    <center><p><a href="pag1.html">Voltar para a página inicial</a></p></center>
+
+    <footer>
+        <p>&copy; 2026 Áquaflora. Preservar é viver.</p>
+    </footer>
+
+</body>
+</html>

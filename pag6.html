@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Faça uma Doação | ONG Hídrica</title>
+
+    <link rel="stylesheet" href="doacoes.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f8f7;
+    color: #183b3b;
+}
+             main{
+            background-color: RGB (144, 190, 109);
+            width: 1024px;
+            padding: 10px;
+            margin: auto;
+        }
+   nav ul{
+            height: 38px;
+            list-style: none;
+            padding: 0;
+            border: none; 
+            background-color: transparent;
+        }
+ 
+        nav ul li{
+            float: left;
+            border: none; 
+        }
+ 
+ 
+        nav ul li a{
+            color:#2D6A4F;
+            text-decoration: none;
+            font-size: 1.2em;
+            padding: 8px 16px;
+            line-height: 2em;
+            text-align: center;
+        }
+        
+
+.doacao {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(77, 190, 171, 0.18),
+            transparent 40%
+        ),
+        #f0f8f7;
+}
+
+.doacao-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 45px;
+
+    background-color: #ffffff;
+    border: 1px solid #dcece8;
+    border-radius: 24px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 45px rgba(19, 85, 78, 0.10);
+
+    animation: aparecer 0.8s ease;
+}
+
+.doacao-icone {
+    width: 85px;
+    height: 85px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e0f5ef;
+    color: #078b79;
+
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+.subtitulo {
+    display: block;
+    margin-bottom: 15px;
+
+    color: #078b79;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.doacao h1 {
+    margin-bottom: 22px;
+
+    color: #163e3c;
+    font-size: clamp(30px, 5vw, 43px);
+    line-height: 1.2;
+}
+
+.doacao h1 span {
+    display: block;
+    color: #078b79;
+}
+
+.descricao {
+    max-width: 500px;
+    margin: 0 auto 20px;
+
+    color: #536c6a;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.mensagem {
+    margin-bottom: 30px;
+    padding: 18px;
+
+    background-color: #f1faf7;
+    border-left: 4px solid #078b79;
+    border-radius: 8px;
+
+    color: #315a55;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.botao-doacao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 17px 28px;
+
+    background-color: #078b79;
+    color: #ffffff;
+
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.botao-doacao:hover {
+    background-color: #056b5d;
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(7, 139, 121, 0.25);
+}
+
+.botao-doacao:focus-visible {
+    outline: 3px solid #163e3c;
+    outline-offset: 4px;
+}
+
+
+.rodape-doacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-top: 30px;
+    padding-top: 22px;
+
+    border-top: 1px solid #e5efec;
+
+    color: #6b8580;
+    font-size: 13px;
+}
+
+.rodape-doacao i {
+    color: #078bce;
+    font-size: 17px;
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media (max-width: 600px) {
+    .doacao {
+        padding: 30px 15px;
+    }
+}
+
+    .doacao-card {
+        padding: 35px 22px;
+        border-radius: 18px;
+    }
+
+    .doacao-icone {
+        width: 70px;
+        height: 70px;
+        font-size: 30px;
+    }
+
+    .subtitulo {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .descricao {
+        font-size: 15px;
+    }
+
+    .mensagem {
+        font-size: 14px;
+        padding: 15px;
+    }
+
+    .botao-doacao {
+        width: 100%;
+        padding: 16px 12px;
+        font-size: 15px;
+    }
+
+    .rodape-doacao {
+        font-size: 12px;
+    }
+</style>
+<body>
+         <body style="background-color: rgb(245, 245, 245);">
+    <main>
+        <nav>
+            <ul>
+                <li><a href="pag2.html">A vida começa na água</a></li>
+                <li><a href="pag3.html">Nossa missão</a></li>
+                <li><a href="pag4.html">A natureza precisa de nós</a></li>
+                <li><a href="pag5.html">Faça parte dessa corrente</a></li>
+                <li><a href="pag6.html">Doações</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <section class="doacao">
+        <div class="doacao-card">
+
+            <div class="doacao-icone">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+
+            <span class="subtitulo">Juntos pela água e pela vida</span>
+
+            <h1>
+                Ajude a preservar
+                <span>o que é essencial</span>
+            </h1>
+
+            <p class="descricao">
+                Sua contribuição fortalece nossa missão de proteger
+                os recursos hídricos e conscientizar mais pessoas
+                sobre a importância da preservação ambiental.
+            </p>
+
+            <p class="mensagem">
+                Não importa o tamanho da sua doação.
+                Cada contribuição pode ajudar a construir
+                um futuro mais sustentável.
+            </p>
+
+            <a href="#doar" class="botao-doacao">
+                <i class="fa-solid fa-heart"></i>
+                Faça sua doação
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <div class="rodape-doacao">
+                <i class="fa-solid fa-droplet"></i>
+                <span>
+                    Cada gota conta. Cada atitude importa.
+                </span>
+            </div>
+    <center><p><a href="pag1.html">Voltar para a página inicial</a></p></center>
+
+        </div>
+    </section>
+
+</body>
+</html>

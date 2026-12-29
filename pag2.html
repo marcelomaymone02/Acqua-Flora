@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Áquaflora: a vida começa na água. Conheça a origem da vida nos oceanos e como preservar nossos rios e nascentes.">
+    <title>Áquaflora | A vida começa na água</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --cor-fundo: #eef2f3;
+            --cor-caixa: #ffffff;
+            --cor-destaque: #0077b6;
+            --cor-titulo: #041616;
+            --cor-titulo-fundo: #f0f7f7;
+            --cor-texto: #333333;
+
+            --fonte-titulo: 'Carter One', cursive, sans-serif;
+            --fonte-texto: 'Lato', Arial, sans-serif;
+
+            --largura-conteudo: 800px;
+            --raio: 12px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+          main{
+            background-color: RGB (144, 190, 109);
+            width: 1024px;
+            padding: 10px;
+            margin: auto;
+        }
+   nav ul{
+            height: 38px;
+            list-style: none;
+            padding: 0;
+            border: none; 
+            background-color: transparent;
+        }
+ 
+        nav ul li{
+            float: left;
+            border: none; 
+        }
+ 
+ 
+        nav ul li a{
+            color:#2D6A4F;
+            text-decoration: none;
+            font-size: 1.2em;
+            padding: 8px 18px;
+            line-height: 2em;
+            text-align: center;
+        }
+        body {
+            margin: 0;
+            font-family: var(--fonte-texto);
+            line-height: 1.6;
+            color: var(--cor-texto);
+            background-color: var(--cor-fundo);
+        }
+ .bgimg-1, .bgimg-2, .bgimg-3 {
+            position: relative;
+            opacity: 0.75;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+ 
+        .bgimg-1 {
+            background-image: url('');
+            min-height: 100%;
+        }
+ 
+     
+ 
+        .caption {
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            text-align: center;
+            font-family: 'Carter One', cursive;
+        }
+   
+        .parallax {
+            position: relative;
+            display: grid;
+            place-items: center;
+            min-height: 50vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        .parallax--hero {
+            min-height: 100vh;
+            background-image: url('imagens/Logo.jfif');
+        }
+
+        .parallax--rio-1,
+        .parallax--rio-2 {
+            min-height: 450px;
+            background-image: url('imagens/Rioo.png');
+        }
+
+        .parallax__titulo {
+            margin: 0 20px;
+            padding: 20px 30px;
+            font-family: var(--fonte-titulo);
+            font-size: clamp(1.4rem, 4vw, 2.2rem);
+            font-weight: 400;
+            letter-spacing: 3px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #ffffff;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 8px;
+        }
+
+       
+        main {
+            padding: 20px 20px 40px;
+        }
+
+        .caixa {
+            max-width: var(--largura-conteudo);
+            margin: 40px auto;
+            padding: 30px 40px;
+            background-color: var(--cor-caixa);
+            border-top: 5px solid var(--cor-destaque);
+            border-radius: var(--raio);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.459);
+        }
+
+        .caixa h2 {
+            margin: 10px 0 15px;
+            padding: 10px 15px;
+            font-family: var(--fonte-titulo);
+            font-size: 1.25rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--cor-titulo);
+            background-color: var(--cor-titulo-fundo);
+            border-left: 4px solid var(--cor-destaque);
+            border-radius: 4px;
+        }
+
+        .caixa p {
+            margin: 0 0 15px;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        .caixa p:last-child {
+            margin-bottom: 0;
+        }
+
+        .caixa ul {
+            margin: 0 0 20px;
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+
+        .caixa li {
+            margin-bottom: 8px;
+        }
+
+        .caixa p + h2 {
+            margin-top: 30px;
+        }
+
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #ffffff;
+            background-color: var(--cor-titulo);
+        }
+ 
+        @media (max-width: 1024px), (hover: none) {
+            .parallax {
+                background-attachment: scroll;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .caixa {
+                padding: 20px;
+                margin: 24px auto;
+            }
+
+            .caixa p {
+                text-align: left;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .parallax {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+</head>
+   <body style="background-color: rgb(245, 245, 245);">
+    <main>
+        <nav>
+            <ul>
+                <li><a href="pag2.html">A vida começa na água</a></li>
+                <li><a href="pag3.html">Nossa missão</a></li>
+                <li><a href="pag4.html">A natureza precisa de nós</a></li>
+                <li><a href="pag5.html">Faça parte dessa corrente</a></li>
+                <li><a href="pag6.html">Doações</a></li>
+            </ul>
+        </nav>
+    </main>
+<body>
+
+    <header class="parallax parallax--hero" role="img" aria-label="Imagem de água e natureza">
+    </header>
+
+    <main>
+
+        <section class="caixa">
+            <h2>A Vida Começa na Água: Da Origem do Planeta ao Nosso Futuro</h2>
+            <p>Quando olhamos para a vastidão do oceano ou para a calma de um rio, nem sempre nos damos conta de que estamos contemplando o próprio berço da existência. Muito antes dos primeiros vegetais cobrirem a terra firme ou dos primeiros animais caminharem sobre ela, a história da vida no planeta Terra já estava sendo escrita submersa.</p>
+            <p>Dizer que a vida começa na água não é apenas uma metáfora poética — é uma verdade biológica, científica e histórica que conecta a origem do nosso mundo à nossa própria sobrevivência diária.</p>
+        </section>
+
+        <section class="caixa">
+            <h2>O Berço Primevo da Existência</h2>
+            <p>Há bilhões de anos, as primeiras formas de vida — organismos microscópicos e simples — emergiram nas profundezas dos oceanos ancestrais. Protegidos pela água da radiação e abastecidos por minerais dissolvidos, esses seres pioneiros começaram a transformar o planeta. Foi a partir dos oceanos que o oxigênio começou a ser produzido em escala, moldando a atmosfera e abrindo caminho para a incrível biodiversidade que conhecemos hoje.</p>
+            <p>A água não foi apenas o cenário onde a vida surgiu; ela foi o meio essencial sem o qual a biologia jamais teria acontecido.</p>
+        </section>
+
+    </main>
+
+    <div class="parallax parallax--rio-1" role="img" aria-label="Imagem de um rio">
+        
+    </div>
+
+    <main>
+
+        <section class="caixa">
+            <h2>O Vínculo Biológico: Água em Tudo o que Somos</h2>
+            <p>A conexão da água com a vida não ficou estagnada no passado distante. Ela permanece gravada em cada célula de cada ser vivo.</p>
+
+            <ul>
+                <li><strong>No corpo humano:</strong> cerca de 60% do nosso organismo é composto por água. Ela transporta nutrientes, regula nossa temperatura e mantém nossos órgãos em funcionamento.</li>
+                <li><strong>Nos ecossistemas:</strong> rios, nascentes e aquíferos funcionam como as veias e artérias do planeta, distribuindo vitalidade para florestas, solos e faunas inteiras.</li>
+                <li><strong>No clima global:</strong> os oceanos e grandes massas hídricas atuam como os verdadeiros reguladores térmicos da Terra, absorvendo calor e permitindo que o clima continue habitável.</li>
+            </ul>
+
+            <p>Sem a água, a complexidade da vida simplesmente colapsa.</p>
+        </section>
+
+        <section class="caixa">
+            <h2>Regenerar o Presente para Garantir o Amanhã</h2>
+            <p>Na Áquaflora, acreditamos que restaurar e proteger nossos recursos hídricos é o passo mais importante para garantir um futuro sustentável. Cada nascente preservada, cada oceano limpo e cada ação de conscientização ajudam a manter viva essa engrenagem perfeita da natureza.</p>
+        </section>
+
+        <section class="caixa">
+            <h2>Reconhecer e Proteger</h2>
+            <p>Reconhecer que a vida começa na água é o primeiro passo para mudar a forma como nos relacionamos com ela. Não se trata de um recurso inesgotável, mas de um patrimônio vivo que precisa do nosso respeito e proteção.</p>
+
+            <h2>Faça Parte Dessa Transformação</h2>
+            <p>A preservação dos nossos rios e oceanos começa com pequenas atitudes e com o apoio de quem acredita no poder da natureza.</p>
+        </section>
+
+    </main>
+
+    <div class="parallax parallax--rio-2" role="img" aria-label="Imagem de um rio">
+    </div>
+    <center><p><a href="pag1.html">Voltar para a página inicial</a></p></center>
+    <footer>
+        <p>&copy; 2026 Áquaflora. Preservar é viver.</p>
+    </footer>
+
+</body>
+</html>
